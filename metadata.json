@@ -1,0 +1,6 @@
+{
+  "name": "Orphanage Facility & Resource Manager",
+  "description": "Full-stack administrative dashboard, mobile emulator, and developer workspace for orphanage facilities, child records, real-time staff chat, and store inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
